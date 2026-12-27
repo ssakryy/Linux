@@ -1,0 +1,9 @@
+﻿watch_dir: C:/Users/Александр/linux/configs
+baseline_dir: C:/Users/Александр/linux/baseline
+log_file: C:/Users/Александр/linux/agent.log
+patterns:
+  - "*.conf"
+  - "*.ini"
+  - "*.yaml"
+telegram:
+  enabled: true

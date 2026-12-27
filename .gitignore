@@ -1,0 +1,7 @@
+.venv/
+.env
+baseline/
+agent.log
+__pycache__/
+*.pyc
+new.yaml
